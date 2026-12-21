@@ -1,0 +1,108 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle, #173968, #050d20);
+    color: #FFD700;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 35px 10px;
+}
+
+h1 {
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+h2 {
+    color: white;
+}
+
+.cake {
+    margin: 100px auto 40px;
+    width: 310px;
+    position: relative;
+}
+
+.layer {
+    margin: auto;
+    border: 3px solid #FFD700;
+    border-radius: 12px;
+    background: linear-gradient(
+        90deg, #10294f, #315a8c, #10294f
+    );
+    position: relative;
+}
+
+.top {
+    width: 120px;
+    height: 65px;
+}
+
+.middle {
+    width: 210px;
+    height: 75px;
+}
+
+.bottom {
+    width: 300px;
+    height: 85px;
+}
+
+.candles {
+    display: flex;
+    justify-content: center;
+    gap: 23px;
+    position: absolute;
+    top: -65px;
+    left: 0;
+    right: 0;
+}
+
+.candle {
+    width: 13px;
+    height: 60px;
+    background: #FFD700;
+    border-radius: 5px;
+    position: relative;
+}
+
+.flame {
+    position: absolute;
+    top: -20px;
+    left: 2px;
+    width: 10px;
+    height: 17px;
+    background: orange;
+    border-radius: 50%;
+    box-shadow: 0 0 15px yellow;
+    animation: flicker 0.5s infinite alternate;
+}
+
+@keyframes flicker {
+    from { transform: scale(0.8); }
+    to { transform: scale(1.2); }
+}
+
+button {
+    background: #FFD700;
+    color: #102040;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+#message {
+    color: white;
+    font-size: 21px;
+}
+
+.stars {
+    font-size: 25px;
+}
